@@ -2,6 +2,8 @@ Welcome to the AppSettingsManager wiki!
 
 Helpful Information:
 
+[.net API Information](https://learn.microsoft.com/en-us/aspnet/core/web-api/?view=aspnetcore-7.0)
+
 [Dependency Injection](https://learn.microsoft.com/en-us/dotnet/core/extensions/dependency-injection)
 
 [Install EntityFramework](https://learn.microsoft.com/en-us/ef/core/cli/dotnet)
