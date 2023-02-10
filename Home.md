@@ -37,3 +37,5 @@ Helpful Information:
 - You should now be able to run the API
 - A swagger window should automatically open in your browser, if it doesn't this should work: https://localhost:7107/swagger/
 - You can test any controller methods from the swagger window
+
+![image](https://user-images.githubusercontent.com/94927509/217981566-5868864e-4023-4e3f-bfd3-527e741639d5.png)
