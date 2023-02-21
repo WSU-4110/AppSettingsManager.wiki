@@ -37,6 +37,8 @@ Helpful Information:
 ## Running API Locally
 - Get docker container running locally and db setup
 - You should now be able to run the API
+- Navigate to AppSettingsManagerAPI\AppSettingsManagerApi in terminal
+- Run "dotnet run AppsettingsManagerApi.csproj"
 - A swagger window should automatically open in your browser, if it doesn't this should work: https://localhost:7107/swagger/
 - You can test any controller methods from the swagger window
 
